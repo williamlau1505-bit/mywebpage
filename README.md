@@ -2,6 +2,8 @@
 
 **For your design only.** React + Tailwind CSS 單頁網站：產品開發及生產一站式服務介紹。
 
+> 🔗 **線上預覽**：<https://williamlau1505-bit.github.io/mywebpage/>（透過 GitHub Actions 自動部署）
+
 ## 技術棧
 
 - React 18（Functional Components + Hooks）
