@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-Hant" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hermon Ind Limited｜產品開發及生產 — For Your Design Only</title>
+    <meta
+      name="description"
+      content="Hermon Ind Limited 產品設計顧問，以 Human-Centered Innovation 為核心，提供產品開發及生產一站式服務：工業設計、結構工程、打樣驗證到量產管理。讓每一個創意，成為改變世界的產品。"
+    />
+    <meta
+      name="keywords"
+      content="產品設計,產品開發,工業設計,結構設計,量產管理,智慧家居,消費性電子,Hermon Ind Limited"
+    />
+    <meta name="author" content="Hermon Ind Limited" />
+    <meta name="theme-color" content="#0A0A0C" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Hermon Ind Limited" />
+    <meta property="og:title" content="Hermon Ind Limited — For Your Design Only" />
+    <meta
+      property="og:description"
+      content="從概念發想到品牌落地，Hermon 陪伴您完成產品開發及生產的每一步。"
+    />
+    <meta property="og:locale" content="zh_TW" />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath d='M3 33 15 9l9 17 5-8 8 15Z' fill='%234ADE80'/%3E%3C/svg%3E"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Noto+Sans+TC:wght@500;700;900&family=JetBrains+Mono:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      /* Theme bootstrap: run before paint to avoid flash.
+         Respects stored preference, otherwise falls back to system preference. */
+      (function () {
+        try {
+          var stored = localStorage.getItem('hermon-theme');
+          var dark = stored ? stored === 'dark' : !window.matchMedia('(prefers-color-scheme: light)').matches;
+          document.documentElement.classList.toggle('dark', dark);
+        } catch (e) {
+          document.documentElement.classList.add('dark');
+        }
+      })();
+    </script>
+  </head>
+  <body class="bg-paper font-body text-ink-950 antialiased dark:bg-ink-950 dark:text-paper">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

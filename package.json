@@ -1,0 +1,24 @@
+{
+  "name": "hermon-ind-limited",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Hermon Ind Limited — 產品開發及生產單頁式官網 (React + Tailwind CSS)",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "autoprefixer": "^10.4.20",
+    "playwright": "^1.65.2",
+    "postcss": "^8.4.49",
+    "tailwindcss": "^3.4.17",
+    "vite": "^5.4.11"
+  }
+}
